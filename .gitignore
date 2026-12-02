@@ -40,3 +40,6 @@ scrub-history.sh
 # Publication safety checks (see NOTES.md)
 check_public.py
 verify_live.py
+
+# Publisher PDFs of the Oxford Handbook chapters, kept locally only
+other files/
